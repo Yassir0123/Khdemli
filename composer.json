@@ -1,0 +1,7 @@
+{
+    "require": {
+        "stripe/stripe-php": "^12.3",
+        "phpoffice/phpword": "^1.3",
+        "setasign/fpdi": "^2.6"
+    }
+}
